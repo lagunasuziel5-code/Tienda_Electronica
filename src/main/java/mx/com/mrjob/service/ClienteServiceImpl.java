@@ -25,7 +25,7 @@ public class ClienteServiceImpl implements ClienteService {
 
 			if (cliente != null && !cliente.isEmpty()) {
 				response.setCode(1);
-				response.setMessage("Registros de computadoras obtenidos");
+				response.setMessage("Registros de clientes obtenidos");
 				response.setContent(cliente);
 			} else {
 				response.setCode(-1);
@@ -121,7 +121,7 @@ public class ClienteServiceImpl implements ClienteService {
 		} catch (Exception exception) {
 			response.setCode(-100);
 			exception.printStackTrace();
-			response.setMessage("Error al actualizar las computadora, verifique");
+			response.setMessage("Error al actualizar los Clientes, verifique");
 		}
 		return response;
 	}
@@ -143,7 +143,7 @@ public class ClienteServiceImpl implements ClienteService {
 
 	    } catch (Exception e) {
 	        response.setCode(-100);
-	        response.setMessage("Error al eliminar la computadora");
+	        response.setMessage("Error al eliminar el cliente");
 	    }
 		return response;
 	}
